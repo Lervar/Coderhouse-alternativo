@@ -1,0 +1,561 @@
+/*===========================
+    Importacion de fuentes
+===========================*/
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+/*"Inter", sans-serif;*/
+
+/*===========================
+        Variables CSS 
+===========================*/
+:root{
+    --fuente-principal: "Inter", sans-serif;
+    --color-principal: #345995;
+    --color-secundario: #669BBC;
+    --color-terciario: #C1121F;
+    --color-texto: #020202;
+    --color-fondo: #f1edee;
+
+    --ancho-maximo: 1200px;
+    --radio-borde: 20px;
+}
+
+/*===========================
+        Reset CSS 
+===========================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*===========================
+    Estilos y sus secciones 
+===========================*/
+body {
+    font-family: var(--fuente-principal);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--color-fondo);
+    position: relative;
+}
+
+header::after {
+    content: "";
+    display: block;
+    height: 30px;
+    background: linear-gradient(
+        to bottom,
+        #6cb4ee 0%,
+        #6cb4ee 33.33%,
+        white 33.33%,
+        white 66.66%,
+        #6cb4ee 66.66%,
+        #6cb4ee 100%
+    );
+}
+
+header .container {
+    display: flex;
+    align-items:center;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+ul {
+    list-style: none;
+}
+
+nav ul {
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+
+nav li:last-child {
+    grid-column:1/3;
+    width: 100%;
+    justify-self:center;
+}
+
+nav a {
+    display: block;
+    width: 100%;
+    text-align: center;
+
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+
+    padding: 1rem;
+    border-radius: var(--radio-borde);
+
+    transition: .3s;
+    box-shadow: 0 3px 8px rgba(0,0,0,.15);
+}
+
+nav a:hover {
+    background-color: var(--color-terciario);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,.25);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-fondo);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+main img {
+    margin-bottom: 1rem;
+    border-radius: var(--radio-borde);
+    justify-self: center;
+}
+
+main h1,
+main h2,
+main h3{
+    text-align:center;
+    align-self:center;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    justify-self: center;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+figcaption {
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+footer {
+  background-color: var(--color-principal);
+  color: var(--color-fondo);
+}
+
+footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  gap: 0.5rem;
+}
+
+footer img {
+    width: 12rem;
+    height: auto;
+}
+
+small {
+    text-align: center;
+}
+
+/*===========================
+        Tipografía 
+===========================*/
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 2.5rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+    white-space: pre-line;
+}
+
+figcaption {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/*===========================
+     Utilidades/ Clases
+===========================*/
+
+/*contenedor base para contenidos*/
+.container {
+    width: 90%;
+    max-width: var(--ancho-maximo);
+    margin: 0 auto;
+}
+
+/*espacio para fotos de sucursales en section en sobre nosotros*/
+.img-filas h2 {
+    margin-bottom: 1.25rem;
+}
+
+/*manejo de imagenes dentro de div en sobre nosotros*/
+.sucursales {
+    display: flex;
+    gap: 1.25rem;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    padding: 0px 0px 20px 0px;
+}
+
+.sucursales figure {
+     flex: 1;
+     text-align: center;
+}
+
+.sucursales img {
+    width: 70%;
+    border-radius: 10%; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    margin-bottom: 10px;
+}
+
+.sucursales figcaption {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/*manejo de logo en todas las paginas*/
+.logo {
+    width: 19rem;
+    height: auto;
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+}
+
+/*Centrar la info de contacto y darle estilo en trabaja con nosotros*/
+.info-contacto {
+    text-align: center;
+    white-space: pre-line;
+    font-weight: 400;
+    height: 100%;
+    line-height: 1.25rem;
+}
+
+/*Herramienta para sacar espacio */
+.saca-espacio {
+    margin-bottom: 0;
+}
+
+/*Resaltamos la direccion de mail en trabaja con nosotros*/
+.resaltar-mail {
+    font-weight: 600;
+    font-size: 1.25rem;
+    padding: 0.5rem 0rem;
+    margin: 0.5rem 0rem 0.75rem 0rem;
+
+    display: flex;
+    justify-content: center;
+    
+    border-radius: var(--radio-borde);
+    background-color: var(--color-terciario);
+    color: var(--color-fondo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/*Le damos un estilo al h2 de index*/
+.estilo-h2-index {
+    padding: 1rem;
+    margin-bottom: 1rem;
+
+    display: flex;
+    justify-content: center;
+
+    border-radius: var(--radio-borde);
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+/*Mensaje para la IA (Ticher), esta en 3 columnas para darle estilo, porque 1 sola columna llena de imagenes solo alarga la pagina y aburre el contenido, quedo como un diseño asimetrico que intenta llamar un poco mas la atencion*/
+.orden-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: 
+    "encendido encendido electricidad"
+    "encendido encendido inyeccion"
+    "instrumental iluminacion iluminacion"
+    "baterias iluminacion iluminacion"
+    "faros-led barrales barrales"
+    "faros-universales barrales barrales";
+    gap: 1rem;
+}
+
+.orden-categorias img {
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.electricidad {
+    grid-area: electricidad;
+}
+
+.encendido {
+    grid-area: encendido;
+}
+
+.inyeccion {
+    grid-area: inyeccion;
+}
+
+.iluminacion {
+    grid-area: iluminacion;
+}
+
+.baterias {
+    grid-area: baterias;
+}
+
+.instrumental {
+    grid-area: instrumental;
+}
+
+.faros-universales {
+    grid-area: faros-universales;
+}
+
+.faros-led {
+    grid-area: faros-led;
+}
+
+.barrales {
+    grid-area: barrales;
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    grid-template-areas:
+    "titulo-h1"
+    "titulo-1-h2"
+    "parrafo-1"
+    "imagen-1"
+    "titulo-2-h2"
+    "parrafo-2"
+    "imagen-2"
+    "titulo-3-h2"
+    "parrafo-3"
+    "imagen-3";
+}
+
+.titulo-h1{
+    grid-area: titulo-h1;
+    margin: 0;
+}
+
+.titulo-1-h2{
+    grid-area: titulo-1-h2;
+    margin: 0;
+}
+
+.parrafo-1{
+    grid-area: parrafo-1;
+    margin: 0;
+}
+
+.imagen-1{
+    grid-area: imagen-1;
+    margin: 0;
+}
+
+.titulo-2-h2{
+    grid-area: titulo-2-h2;
+    margin: 0;
+}
+
+.parrafo-2{
+    grid-area: parrafo-2;
+    margin: 0;
+}
+
+.imagen-2{
+    grid-area: imagen-2;
+    margin: 0;
+}
+
+.titulo-3-h2{
+    grid-area: titulo-3-h2;
+    margin: 0;
+}
+
+.parrafo-3{
+    grid-area: parrafo-3;
+    margin: 0;
+}
+
+.imagen-3{
+    grid-area: imagen-3;
+}
+
+/*===========================
+   Breakpoint para tablet
+===========================*/
+@media (min-width:768px){
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+.orden-categorias{
+    grid-template-columns: repeat(2,1fr);
+    grid-template-areas: 
+    "encendido inyeccion"
+    "electricidad baterias"
+    "instrumental iluminacion"
+    "faros-universales faros-led "
+    "barrales none";
+    }
+
+}
+
+/*===========================
+   Breakpoint para desktop
+===========================*/
+@media (min-width: 1024px) {
+
+/*===========================
+    Estilos y sus secciones 
+===========================*/
+
+header .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-left: auto;
+    margin-bottom: 0;
+}
+
+nav li {
+    align-items: center;
+    justify-content: center;
+}
+
+nav li:last-child {
+    grid-column: auto;
+    width: auto;
+    justify-self: auto;
+}
+
+nav a {
+    font-size: 1.25rem;
+}
+
+/*===========================
+     Utilidades/ Clases
+===========================*/
+
+/*Resaltamos la direccion de mail en trabaja con nosotros*/
+.resaltar-mail{
+    margin: 2rem 0rem;
+}
+
+/*manejo de imagenes dentro de div en sobre nosotros*/
+.sucursales {
+    flex-direction: row;
+}
+
+/*Ordenamos las categorias del index con un grid-template-areas*/
+.orden-categorias{
+    grid-template-columns: repeat(3,1fr);
+    margin-bottom: 1rem;
+    grid-template-areas: 
+    "encendido inyeccion electricidad"
+    "baterias instrumental iluminacion"
+    "faros-universales faros-led barrales";
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: 
+    "titulo-h1 titulo-h1 titulo-h1"
+    "titulo-1-h2 titulo-1-h2 titulo-1-h2"
+    "parrafo-1 parrafo-1 imagen-1"
+    "titulo-2-h2 titulo-2-h2 titulo-2-h2"
+    "parrafo-2 parrafo-2 imagen-2"
+    "titulo-3-h2 titulo-3-h2 titulo-3-h2"
+    "parrafo-3 parrafo-3 imagen-3";
+}
+
+.orden-servicios .parrafo-1,
+.orden-servicios .parrafo-2,
+.orden-servicios .parrafo-3{
+    justify-self: start;
+    align-self: center;
+}
+
+/*Ordenamos el main de la pagina de servicios con grid-template-areas*/
+.orden-servicios parrafo-1 parrafo-2 parrafo-3{
+    justify-content: center;
+    align-items: center;
+    max-width: 80%;
+}
+
+/*Ordenamos el footer con grid para desktop*/
+footer .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-self: center;
+    justify-items: center;
+    grid-template-areas: 
+    "logo-footer small-footer facebook";
+}
+
+.logo-footer{
+    grid-area: logo-footer;
+}
+
+.facebook{
+    grid-area: facebook;
+}
+
+.small{
+    grid-area: small-footer;
+}
+
+}
