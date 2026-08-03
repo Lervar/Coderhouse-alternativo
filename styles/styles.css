@@ -17,38 +17,54 @@
     Estilos y sus secciones 
 ===========================*/
 body {
-    font-family: var(--fuente-principal);
-    color: var(--color-texto);
-    background-color: var(--color-fondo);
+    font-family: "Inter", sans-serif;
+    color: #020202;
+    background-color: #ffffff;
     line-height: 1.6;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
 
-header {
-
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
 main {
-
+    padding: 1rem 0;
+    background-color: #ffffff;
+    gap: 1rem;
 }
 
-main h1,
-main h2,
-main h3{
-    text-align:center;
-    align-self:center;
-    margin-bottom: 0.5rem;
+main img {
+    border-radius: 10px;
 }
 
-p {
-    margin-bottom: 1rem;
-    justify-self: center;
-}
 
 footer {
+    padding: 1rem 0;
+    background-color: #345995;
+    color: #ffffff;
+    
+}
 
+footer ul {
+    list-style: none;
+    text-decoration: none;
+    padding: 0;
+}
+
+footer p {
+    opacity: 80%;
+}
+
+small {
+    display: block;
+    margin: 1rem 1rem;
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid #ffffff;
 }
 
 /*===========================
@@ -87,9 +103,98 @@ figcaption {
      Utilidades/ Clases
 ===========================*/
 
-/*contenedor base para contenidos*/
-.container {
+/*bandera de header*/
+.bandera {
+    height: 20px;
+    background: linear-gradient(
+        to bottom,
+        #6cb4ee 0%,
+        #6cb4ee 33.33%,
+        #ffffff 33.33%,
+        #ffffff 66.66%,
+        #6cb4ee 66.66%,
+        #6cb4ee 100%
+    );
+}
+
+/*Estilizar iconos de navegacion*/
+.iconos-navegacion {
+    border-radius: 10px;
+    border: 1px solid #000000;
+    padding-left: 10px;
+    
+}
+
+/*estilizar tamaño de carrusel de index*/
+.tamañocarrusel {
     width: 90%;
-    max-width: var(--ancho-maximo);
     margin: 0 auto;
+}
+
+/*estilizado de boton de contacto en index*/
+.card-contacto {
+    background-color: #C1121F;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.card-contacto:hover {
+    background-color: #FFF07C;
+    color: #000000;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+/*------Seccion de contacto--------*/
+
+/*fondo de parte superior de la pagina de contacto*/
+.color-fondo-contacto {
+    background-color: #345995;
+    color: #ffffff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/*estilizar iconos en pagina de contacto*/
+.iconos-contacto {
+    width: 60px;
+    height: 60px;
+    padding: 15px;
+    margin: 10px;
+
+    border-radius: 10px;
+    background-color: #C1121F;
+}
+
+/*tamaño de las cajas de contacto*/
+.tamaño-cajas {
+    width: 90%;
+    justify-self: center;
+    margin: 0 auto;
+    box-shadow: #000000 0px 0px 5px;
+    border-radius: 10px;
+    
+}
+
+.tamaño-cajas:hover {
+    transform: scale(1.01);
+    transition: transform 0.3s ease-in-out;
+}
+
+/*------clases varias*------/
+
+/*color de texto hover amarillo*/
+.texto-hover-amarillo:hover {
+    color: #FFF07C;
+}
+
+/*color de texto hover rojo*/
+.texto-hover-rojo:hover {
+    color: #C1121F;
+    transition: color 0.5s ease-in-out;
+}
+
+/*sacar padding superior a contacto*/
+.sacar-padding {
+    padding-top: 0;
 }
