@@ -59,6 +59,11 @@ footer p {
     opacity: 80%;
 }
 
+footer p:hover {
+    opacity: 100%;
+    transition: opacity 0.5s ease-in-out;
+}
+
 small {
     display: block;
     margin: 1rem 1rem;
@@ -74,6 +79,7 @@ h1 {
     font-size: 2.5rem;
     font-weight: 700;
     line-height: 3rem;
+    white-space: pre-line;
 }
 
 h2 {
@@ -97,6 +103,7 @@ p {
 figcaption {
     font-size: 1rem;
     font-weight: 500;
+    white-space: pre-line;
 }
 
 /*===========================
@@ -125,6 +132,8 @@ figcaption {
     
 }
 
+/*-------INDEX--------*/
+
 /*estilizar tamaño de carrusel de index*/
 .tamañocarrusel {
     width: 90%;
@@ -145,7 +154,7 @@ figcaption {
     transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
 }
 
-/*------Seccion de contacto--------*/
+/*------CONTACTO--------*/
 
 /*fondo de parte superior de la pagina de contacto*/
 .color-fondo-contacto {
@@ -181,7 +190,36 @@ figcaption {
     transition: transform 0.3s ease-in-out;
 }
 
-/*------clases varias*------/
+/*------------SOBRE NOSOTROS---------------*/
+
+/*cards de abajo*/
+.card-sobre-nosotros {
+    background-color: #345995;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 60%;
+    margin: 0 auto 0.75rem auto;
+}
+
+
+/*--------TRABAJA CON NOSOTROS----------*/
+
+/*estilizado de boton rrhh*/
+.boton-rrhh {
+    background-color: #345995;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 50px;
+}
+
+.boton-rrhh:hover {
+    background-color: #FFF07C;
+    color: #020202;
+    transition: color 0.5s ease-out;
+}
+
+/*------clases varias------*/
 
 /*color de texto hover amarillo*/
 .texto-hover-amarillo:hover {
@@ -192,9 +230,4 @@ figcaption {
 .texto-hover-rojo:hover {
     color: #C1121F;
     transition: color 0.5s ease-in-out;
-}
-
-/*sacar padding superior a contacto*/
-.sacar-padding {
-    padding-top: 0;
 }
