@@ -39,8 +39,9 @@ main {
 
 main img {
     border-radius: 10px;
+    display: flex;
+    justify-self: center;
 }
-
 
 footer {
     padding: 1rem 0;
@@ -154,6 +155,42 @@ figcaption {
     transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
 }
 
+/*------SERVICIOS--------*/
+
+/*botones que estan en la pagina*/
+.botones-servicios {
+    background-color: #345995;
+    color: #ffffff;
+    border-radius: 10px;
+    border-style: none;
+    padding: 0.75rem;
+    font-size: 1.25rem;
+}
+
+.botones-servicios:hover {
+    background-color: #FFF07C;
+    color: #020202;
+    transition: color 0.5s ease-out;
+    font-weight: 600;
+}
+
+/*boton que dirige a whatsapp*/
+.boton-whatsapp{
+    background-color: #25d366;
+    color: #ffffff;
+    padding: 0.75rem;
+    border-radius: 10px;
+}
+
+/*alineacion y tamaño de imagenes dentro de modales*/
+.imagenes-modales {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    margin: auto;
+}
+
+
 /*------CONTACTO--------*/
 
 /*fondo de parte superior de la pagina de contacto*/
@@ -207,10 +244,17 @@ figcaption {
 
 /*estilizado de boton rrhh*/
 .boton-rrhh {
+    display: inline-block;
     background-color: #345995;
     color: #ffffff;
     padding: 1rem;
     border-radius: 50px;
+}
+
+/*tamaño imagen de rrhh*/
+.tamaño-rrhh{
+    min-width: 200px;
+    max-width: 300px;
 }
 
 .boton-rrhh:hover {
