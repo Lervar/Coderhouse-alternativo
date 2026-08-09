@@ -219,7 +219,6 @@ figcaption {
     margin: 0 auto;
     box-shadow: #000000 0px 0px 5px;
     border-radius: 10px;
-    
 }
 
 .tamaño-cajas:hover {
@@ -235,10 +234,12 @@ figcaption {
     color: #ffffff;
     padding: 1rem;
     border-radius: 10px;
-    width: 60%;
-    margin: 0 auto 0.75rem auto;
 }
 
+.card-sobre-nosotros:hover{
+    background-color: #C1121F;
+    transition: color 1s ease-in-out;
+}
 
 /*--------TRABAJA CON NOSOTROS----------*/
 
@@ -247,20 +248,20 @@ figcaption {
     display: inline-block;
     background-color: #345995;
     color: #ffffff;
-    padding: 1rem;
+    padding: 1rem 1.5rem;
     border-radius: 50px;
+}
+
+.boton-rrhh:hover {
+    background-color: #C1121F;
+    transition: color 0.5s ease-out;
+    
 }
 
 /*tamaño imagen de rrhh*/
 .tamaño-rrhh{
     min-width: 200px;
     max-width: 300px;
-}
-
-.boton-rrhh:hover {
-    background-color: #FFF07C;
-    color: #020202;
-    transition: color 0.5s ease-out;
 }
 
 /*------clases varias------*/
