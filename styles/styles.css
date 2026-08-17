@@ -21,9 +21,6 @@ body {
     color: #020202;
     background-color: #ffffff;
     line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
 }
 
 a {
@@ -34,13 +31,10 @@ a {
 main {
     padding: 1rem 0;
     background-color: #ffffff;
-    gap: 1rem;
 }
 
 main img {
     border-radius: 10px;
-    display: flex;
-    justify-self: center;
 }
 
 footer {
@@ -60,11 +54,6 @@ footer p {
     opacity: 80%;
 }
 
-footer p:hover {
-    opacity: 100%;
-    transition: opacity 0.5s ease-in-out;
-}
-
 small {
     display: block;
     margin: 1rem 1rem;
@@ -78,7 +67,7 @@ small {
 ===========================*/
 h1 {
     font-size: 2.5rem;
-    font-weight: 700;
+    font-weight: 300;
     line-height: 3rem;
     white-space: pre-line;
 }
@@ -133,6 +122,28 @@ figcaption {
     
 }
 
+/*Grosor y tamaño de titulos o textos especificos*/
+
+.textos-gruesos{
+    font-weight: 700;
+}
+
+.textos-medios{
+    font-weight: 500;
+}
+
+.textos-finos{
+    font-weight: 300;
+}
+
+.texto-altos{
+    font-size: 2.5rem;
+}
+
+.texto-medianos{
+    font-size: 1.75rem;
+}
+
 /*-------INDEX--------*/
 
 /*estilizar tamaño de carrusel de index*/
@@ -149,29 +160,16 @@ figcaption {
     border-radius: 10px;
 }
 
-.card-contacto:hover {
-    background-color: #FFF07C;
-    color: #000000;
-    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
-}
-
 /*------SERVICIOS--------*/
 
 /*botones que estan en la pagina*/
 .botones-servicios {
-    background-color: #345995;
+    background-color: #C1121F;
     color: #ffffff;
     border-radius: 10px;
     border-style: none;
     padding: 0.75rem;
     font-size: 1.25rem;
-}
-
-.botones-servicios:hover {
-    background-color: #FFF07C;
-    color: #020202;
-    transition: color 0.5s ease-out;
-    font-weight: 600;
 }
 
 /*boton que dirige a whatsapp*/
@@ -190,6 +188,10 @@ figcaption {
     margin: auto;
 }
 
+.card-servicios{
+    box-shadow: #C1121F 0px 0px 5px;
+    border-radius: 10px;
+}
 
 /*------CONTACTO--------*/
 
@@ -221,24 +223,28 @@ figcaption {
     border-radius: 10px;
 }
 
-.tamaño-cajas:hover {
-    transform: scale(1.01);
-    transition: transform 0.3s ease-in-out;
+/*boton de enviar*/
+.boton-enviar{
+    border-style: none;
+    color: #ffffff;
+    background: #C1121F;
+    border-radius: 10px;
+    padding: 0.5rem 0.75rem;
 }
 
 /*------------SOBRE NOSOTROS---------------*/
 
 /*cards de abajo*/
 .card-sobre-nosotros {
-    background-color: #345995;
+    background-color: #C1121F;
     color: #ffffff;
     padding: 1rem;
     border-radius: 10px;
 }
 
-.card-sobre-nosotros:hover{
-    background-color: #C1121F;
-    transition: color 1s ease-in-out;
+.estilo-sucursal{
+    box-shadow: #000000 0px 0px 5px;
+
 }
 
 /*--------TRABAJA CON NOSOTROS----------*/
@@ -246,33 +252,14 @@ figcaption {
 /*estilizado de boton rrhh*/
 .boton-rrhh {
     display: inline-block;
-    background-color: #345995;
+    background-color: #C1121F;
     color: #ffffff;
     padding: 1rem 1.5rem;
     border-radius: 50px;
-}
-
-.boton-rrhh:hover {
-    background-color: #C1121F;
-    transition: color 0.5s ease-out;
-    
 }
 
 /*tamaño imagen de rrhh*/
 .tamaño-rrhh{
     min-width: 200px;
     max-width: 300px;
-}
-
-/*------clases varias------*/
-
-/*color de texto hover amarillo*/
-.texto-hover-amarillo:hover {
-    color: #FFF07C;
-}
-
-/*color de texto hover rojo*/
-.texto-hover-rojo:hover {
-    color: #C1121F;
-    transition: color 0.5s ease-in-out;
 }
