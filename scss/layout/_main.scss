@@ -1,0 +1,52 @@
+@use "../utilities/variables";
+
+main {
+    background-color: variables.$background-color;
+    padding-bottom: 1rem;
+}
+
+main img {
+    border-radius: 10px;
+}
+
+p{
+    margin-bottom: 0.5rem;
+}
+
+label{
+margin-top: 0.75rem;
+}
+
+/*fondo de parte superior de la pagina de contacto*/
+.top-main {
+    background-color: variables.$primary-color;
+    color: variables.$text-color-alternative;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/*centrador de textos varios*/
+.centrador-texto{
+    text-align: center;
+}
+
+/*centrado de seccion index*/
+.center-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.row-section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.center-servicios{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

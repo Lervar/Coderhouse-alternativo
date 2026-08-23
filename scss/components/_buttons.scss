@@ -1,0 +1,40 @@
+@use "../utilities/variables";
+@use "../utilities/mixins-extends";
+
+/*estilizado de boton de contacto en index*/
+.boton-contacto {
+    @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
+    padding: 1rem;
+    margin-top: 0.75rem;
+}
+
+/*botones que estan en la pagina servicios*/
+.botones-servicios {
+    @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
+    border-style: none;
+    padding: 0.75rem;
+    font-size: 1.25rem;
+    margin: 0rem auto 0.75rem auto
+}
+
+/*boton que dirige a whatsapp en la pagina servicios*/
+.boton-whatsapp{
+    @include mixins-extends.boton-estilo(variables.$color-whatsapp, variables.$text-color-alternative, 10px);
+    padding: 1rem;
+}
+
+/*boton de enviar en pagina de contacto*/
+.boton-enviar{
+    border-style: none;
+    @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
+    padding: 0.5rem 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/*estilizado de boton rrhh en pagina trabaja con nosotros*/
+.boton-rrhh {
+    display: inline-block;
+    @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 50px);
+    padding: 1rem 1.5rem;
+    margin: 0rem 1rem 1rem 1rem;
+}

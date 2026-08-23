@@ -1,0 +1,33 @@
+@use "../utilities/variables";
+
+/*bandera de header*/
+.bandera {
+    height: 20px;
+    background: linear-gradient(
+        to bottom,
+        variables.$color-bandera 0%,
+        variables.$color-bandera 33.33%,
+        variables.$background-color 33.33%,
+        variables.$background-color 66.66%,
+        variables.$color-bandera 66.66%,
+        variables.$color-bandera 100%
+    );
+}
+
+/*Estilizar iconos de navegacion*/
+.iconos-navegacion {
+    border-radius: 10px;
+    border: 1px solid variables.$color-border;
+    padding-left: 10px;
+    margin-top: 0.25rem;
+}
+
+.botones-header{
+    margin: 0 2rem 0 auto;
+}
+
+@media (min-width: 992px) {
+    .botones-header{
+        gap: 1rem;
+    }
+}

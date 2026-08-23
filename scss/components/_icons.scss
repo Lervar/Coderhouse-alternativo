@@ -1,0 +1,12 @@
+@use "../utilities/variables";
+
+/*estilizar iconos en pagina de contacto*/
+.iconos-contacto {
+    width: 60px;
+    height: 60px;
+    padding: 15px;
+    margin: 10px;
+
+    border-radius: 10px;
+    background-color: variables.$secondary-color;
+}

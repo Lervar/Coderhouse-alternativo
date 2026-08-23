@@ -14,7 +14,7 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-primary px-2">
+        <nav class="navbar navbar-expand-lg bg-body-primary padding-header">
             <div class="container-fluid">
                 <a href="../index.html">
                     <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
@@ -25,10 +25,10 @@
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                    <div class="navbar-nav">
+                    <div class="navbar-nav botones-header">
                         <a class="nav-link" href="../index.html">Inicio</a>
                         <a class="nav-link" href="./servicios.html">Servicios</a>
-                        <a class="nav-link active iconos-navegacion" aria-current="page" href="./contacto.html">Contacto</a>
+                        <a class="nav-link active iconos-navegacion textos-medios" aria-current="page" href="./contacto.html">Contacto</a>
                         <a class="nav-link" href="./sobre-nosotros.html">Sobre nosotros</a>
                         <a class="nav-link" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
                     </div>
@@ -38,9 +38,9 @@
         <div class="bandera"></div>
     </header>
 
-    <main class="pt-0">
-        <div class="color-fondo-contacto">
-            <div class="text-center container">
+    <main>
+        <div class="top-main">
+            <div class="centrador-texto container">
                 <h1 class="textos-finos">Contáctanos</h1>
                 <h2 class="textos-gruesos">Estamos aquí para ayudarte</h2>
                 <p>Respuesta rápidas para tus problemas</p>
@@ -50,18 +50,17 @@
             <h2 class="textos-gruesos">Informacion de contacto</h2>
             <p>Te atenderemos lo mas rapido posible dentro de nuestros horarios de atención.</p>
         </div>
-
         
-        <div class="row d-flex justify-content-center">
-            <div class="col-md-4 px-0">
-                <div class="card mb-3 tamaño-cajas">
-                    <div class="row g-0">
-                        <div class="col-2 ps-2">
+        <div class="row-section">
+            <div class="col-md-4 padding-contacto">
+                <div class="card tamaño-cajas">
+                    <div class="row">
+                        <div class="col-2">
                             <img src="../recursos/iconos/telefono.png" class="iconos-contacto"
                                 alt="simbolo de telefono">
                         </div>
                         <div class="col-10">
-                            <div class="card-body ms-2">
+                            <div class="card-body">
                                 <h3 class="card-title text-start textos-gruesos">Telefonos</h3>
                                 <p class="card-text text-start texto-hover-rojo"><strong>Casa Central</strong>
                                     +54 3516605711</p>
@@ -73,13 +72,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="card mb-3 tamaño-cajas">
-                    <div class="row g-0">
-                        <div class="col-2 ps-2">
+                <div class="card tamaño-cajas">
+                    <div class="row">
+                        <div class="col-2">
                             <img src="../recursos/iconos/email.png" class="iconos-contacto" alt="simbolo de email">
                         </div>
                         <div class="col-10">
-                            <div class="card-body  ms-2">
+                            <div class="card-body">
                                 <h3 class="card-title text-start textos-gruesos">Email</h3>
                                 <p class="card-text text-start texto-hover-rojo"><strong>Ventas</strong>
                                     <a href="mailto:ventas@casaasdi.com.ar">ventas@casaasdi.com.ar</a>
@@ -91,14 +90,14 @@
                         </div>
                     </div>
                 </div>
-                <div class="card mb-3 tamaño-cajas">
-                    <div class="row g-0">
-                        <div class="col-2 ps-2">
+                <div class="card tamaño-cajas">
+                    <div class="row">
+                        <div class="col-2">
                             <img src="../recursos/iconos/ubicacion.png" class="iconos-contacto"
                                 alt="simbolo de ubicacion">
                         </div>
                         <div class="col-10">
-                            <div class="card-body  ms-2">
+                            <div class="card-body">
                                 <h3 class="card-title text-start textos-gruesos">Ubicación</h3>
                                 <p class="card-text text-start"><strong>Casa Central</strong>
                                     Humberto Primo 712 - Cordoba Capital</p>
@@ -110,13 +109,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="card mb-3 tamaño-cajas">
-                    <div class="row g-0">
-                        <div class="col-2 ps-2">
+                <div class="card tamaño-cajas">
+                    <div class="row">
+                        <div class="col-2">
                             <img src="../recursos/iconos/hora.png" class="iconos-contacto" alt="simbolo de telefono">
                         </div>
                         <div class="col-10">
-                            <div class="card-body  ms-2">
+                            <div class="card-body">
                                 <h3 class="card-title text-start textos-gruesos">Horarios de atención</h3>
                                 <p class="card-text text-start"><strong>Casa Central</strong>
                                     Lunes a Viernes: 9:00 a 13:30- 14:30 a 18:00
@@ -133,15 +132,14 @@
                 </div>
             </div>
 
-            <div class="col-md-4 px-0 d-flex justify-content-center align-items-center">
-                <div class="container tamaño-cajas pt-3 pb-3">
+            <div class="col-md-4 padding-contacto">
+                <div class="container tamaño-cajas padding-card">
                     <h2>Solicitar Cotización</h2>
 
-                    <p>
-                        Complete el formulario y nos pondremos en contacto con usted lo antes posible.
+                    <p>Complete el formulario y nos pondremos en contacto con usted lo antes posible.
                     </p>
 
-                    <form class="row g-3">
+                    <form class="row">
                         <div class="col-md-12">
                             <label for="inputText" class="form-label textos-medios">Nombre Completo</label>
                             <input type="text" class="form-control" id="inputText" placeholder="Nombre completo">
@@ -188,12 +186,12 @@
 
     <footer>
         <div class="container">
-            <div class="d-flex">
+            <div class="logo-frase">
                 <img class="img-fluid" src="../recursos/logo.png" alt="Logo de Casa Asdi" width="130">
-                <p class="p-2 m-0 text-opacity-25 text-center align-content-center">"Los grandes caminos se recorren con quienes nunca te dejan a mitad de viaje."</p>
+                <p class="centrador-texto">"Los grandes caminos se recorren con quienes nunca te dejan a mitad de viaje."</p>
             </div>
-            <p class="mt-1 mb-1">Cordoba - Argentina</p>
-            <h1 class="textos-medios texto-medianos m-0">Enlaces rapidos</h1>
+            <p class="reset-elemento">Cordoba - Argentina</p>
+            <h1 class="textos-medios texto-medianos reset-elemento">Enlaces rapidos</h1>
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="./servicios.html">Servicios</a></li>

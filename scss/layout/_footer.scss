@@ -1,0 +1,33 @@
+@use "../utilities/variables";
+
+footer {
+    padding: 1rem 0;
+    background-color: variables.$primary-color;
+    color: variables.$text-color-alternative;
+
+    ul {
+        list-style: none;
+        text-decoration: none;
+        padding: 0;
+    }
+    
+    p{
+        opacity: 80%;
+        margin: 0;
+        align-content: center;
+    }
+
+    small{
+        display: block;
+        margin: 1rem 1rem;
+        text-align: center;
+        padding-top: 1rem;
+        border-top: 1px solid variables.$background-color;
+    }
+}
+
+/*orden de logo y frase de footer*/
+.logo-frase{
+    display: flex;
+    gap: 1rem;
+}

@@ -1,0 +1,15 @@
+@use "./variables";
+
+/*MIXINS*/
+
+@mixin boton-estilo ($background-color,$color,$border-radius){
+    background-color: $background-color;
+    color: $color;
+    border-radius: $border-radius;
+}
+
+/*EXTENDS*/
+
+%bordes-cards{
+    border-radius: 10px;
+}

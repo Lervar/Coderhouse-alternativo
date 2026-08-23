@@ -14,7 +14,7 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-primary px-2">
+        <nav class="navbar navbar-expand-lg bg-body-primary padding-header">
             <div class="container-fluid">
                 <a href="../index.html">
                     <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
@@ -26,9 +26,9 @@
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                    <div class="navbar-nav">
+                    <div class="navbar-nav botones-header">
                         <a class="nav-link" href="../index.html">Inicio</a>
-                        <a class="nav-link active iconos-navegacion" aria-current="page"
+                        <a class="nav-link active iconos-navegacion textos-medios" aria-current="page"
                             href="./servicios.html">Servicios</a>
                         <a class="nav-link" href="./contacto.html">Contacto</a>
                         <a class="nav-link" href="./sobre-nosotros.html">Sobre nosotros</a>
@@ -40,9 +40,9 @@
         <div class="bandera"></div>
     </header>
 
-    <main class="pt-0">
-        <div class="color-fondo-contacto">
-            <div class="text-center container">
+    <main>
+        <div class="top-main">
+            <div class="centrador-texto container">
                 <h1> Nuestros Servicios</h1>
                 <h2 class="textos-gruesos">Todo lo que tu vehículo necesita</h2>
                 <p>Repuestos, asesoramiento y soluciones confiables</p>
@@ -50,19 +50,19 @@
         </div>
 
         <div class="container">
-            <h2 class="textos-gruesos mb-3">¿Que hacemos?</h2>
+            <h2 class="textos-gruesos">¿Que hacemos?</h2>
 
             <div class="row mb-3 mx-3">
-                <div class="card card-servicios col-md-6 d-flex flex-column justify-content-center align-items-center mb-3">
-                    <h3 class="textos-gruesos text-center">Venta de Repuestos y Accesorios</h3>
+                <div class="card card-servicios col-md-6">
+                    <h3 class="textos-gruesos centrador-texto">Venta de Repuestos y Accesorios</h3>
                     <p>Tenemos 3 locales con atencion continua durante el dia, via Whatsapp, llamadas por telefono, correo electronico y presencialmente. De cualquiera de las formas que el cliente elija, siempre va a ser atendido por un experto que lo va a ayudar a encontrar el repuesto que necesita, y si no lo tenemos en stock, se lo conseguimos en el menor tiempo posible.</p>
                 </div>
-                <div class="col-md-6 d-flex flex-column justify-content-center align-items-center">
-                    <img class="mb-3 img-fluid"
+                <div class="col-md-6 center-servicios">
+                    <img class="img-fluid margin-images"
                         src="../recursos/vendedor.png"
                         alt="Vendedor de repuestos">
 
-                    <button type="button" class="botones-servicios mb-2 mx-auto col-8" data-bs-toggle="modal"
+                    <button type="button" class="botones-servicios" data-bs-toggle="modal"
                         data-bs-target="#modal-ofertas">
                         Nuestras Ofertas
                     </button>
@@ -80,7 +80,7 @@
                             <img class="imagenes-modales" src="../recursos/oferta-bujias.png" alt="oferta de la semana">
                         </div>
                         <div class="modal-footer">
-                            <div class="d-flex align-items-center justify-content-center g-2">
+                            <div>
                                 <img src="../recursos/logo-whatsapp.png" alt="logo de whatsapp" width="60px">
                                 <a class="boton-whatsapp" href="https://wa.me/qr/7BZU5GPEUOCBA1">Escribinos</a>
                             </div>
@@ -90,17 +90,17 @@
             </div>
 
             <div class="row mb-3 mx-3">
-                <div class="card card-servicios col-md-6 d-flex flex-column justify-content-center align-items-center mb-3 text-start">
-                    <h3 class="textos-gruesos text-center">Reparacion de Alternadores y Motores de Arranque</h3>
+                <div class="card card-servicios col-md-6">
+                    <h3 class="textos-gruesos centrador-texto">Reparacion de Alternadores y Motores de Arranque</h3>
                     <p>Ofrecemos servicios de reparación para alternadores y motores de arranque de alta calidad, garantizando el rendimiento y la durabilidad de sus vehículos.
                     Este servicio es exclusivo para empresas que necesiten reparar sus alternadores o motores de arranque, no ofrecemos este servicio a particulares. Para más información sobre este servicio, por favor contáctenos a través de nuestros canales de comunicación.</p>
                 </div>
-                <div class="col-md-6 d-flex flex-column justify-content-center align-items-center">
-                    <img class="mb-3 img-fluid"
+                <div class="col-md-6 center-servicios">
+                    <img class="img-fluid margin-images"
                         src="https://acdn-us.mitiendanube.com/stores/005/554/300/products/18-0741781170c6b58bc517346245209021-1024-1024.webp"
                         alt="Imagen de Reparacion de Motor de Arranque" width="300">
 
-                    <button type="button" class="botones-servicios mb-2 mx-auto col-8" data-bs-toggle="modal"
+                    <button type="button" class="botones-servicios col-8" data-bs-toggle="modal"
                         data-bs-target="#modal-reparacion">
                         Conoce el Proceso
                     </button>
@@ -119,7 +119,7 @@
                                 alt="Proceso de Reparaciones">
                         </div>
                         <div class="modal-footer">
-                            <div class="d-flex align-items-center justify-content-center g-2">
+                            <div>
                                 <img src="../recursos/logo-whatsapp.png" alt="logo de whatsapp" width="60px">
                                 <a class="boton-whatsapp" href="https://wa.me/qr/7BZU5GPEUOCBA1">Escribinos</a>
                             </div>
@@ -129,17 +129,17 @@
             </div>
 
             <div class="row mb-3 mx-3">
-                <div class="card card-servicios col-md-6 d-flex flex-column justify-content-center align-items-center mb-3 text-start">
-                    <h3 class="textos-gruesos text-center">Instalacion de Baterias</h3>
+                <div class="card card-servicios col-md-6">
+                    <h3 class="textos-gruesos centrador-texto">Instalacion de Baterias</h3>
                     <p>Hacemos instalaciones de baterias en los locales y tambien a domicilio para empresas y particulares.
                     Para más información sobre este servicio, por favor contáctenos a través de nuestros canales de comunicación.
                     </p>
                 </div>
-                <div class="col-md-6 d-flex flex-column justify-content-center align-items-center">
-                    <img class="mb-3 img-fluid" src="https://toyotalasheras.com/imagenes/Pilares/Pilar2.avif"
+                <div class="col-md-6 center-servicios">
+                    <img class="img-fluid margin-images" src="https://toyotalasheras.com/imagenes/Pilares/Pilar2.avif"
                         alt="Imagen de Instalacion de Bateria Automotriz" width="300">
 
-                    <button type="button" class="botones-servicios mb-2 mx-auto col-8" data-bs-toggle="modal"
+                    <button type="button" class="botones-servicios col-8" data-bs-toggle="modal"
                         data-bs-target="#modalOfertas">
                         Marcas y financiación
                     </button>
@@ -158,7 +158,7 @@
                                 alt="Financiacion en baterias">
                         </div>
                         <div class="modal-footer">
-                            <div class="d-flex align-items-center justify-content-center g-2">
+                            <div>
                                 <img src="../recursos/logo-whatsapp.png" alt="logo de whatsapp" width="60px">
                                 <a class="boton-whatsapp" href="https://wa.me/qr/7BZU5GPEUOCBA1">Escribinos</a>
                             </div>
@@ -171,12 +171,12 @@
 
     <footer>
         <div class="container">
-            <div class="d-flex">
+            <div class="logo-frase">
                 <img class="img-fluid" src="../recursos/logo.png" alt="Logo de Casa Asdi" width="150">
-                <p class="p-2 m-0 text-opacity-25 text-center align-content-center">"Los buenos viajes empiezan con la tranquilidad de estar preparado."</p>
+                <p class="centrador-texto">"Los buenos viajes empiezan con la tranquilidad de estar preparado."</p>
             </div>
-            <p class="mt-1 mb-1">Cordoba - Argentina</p>
-            <h3 class="textos-medios texto-medianos m-0">Enlaces rapidos</h3>
+            <p class="reset-elemento">Cordoba - Argentina</p>
+            <h3 class="textos-medios texto-medianos reset-elemento">Enlaces rapidos</h3>
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="./servicios.html">Servicios</a></li>

@@ -1,0 +1,27 @@
+@use "../utilities/variables";
+
+/*sombreado en sucursales en la pagina sobre nosotros*/
+.estilo-sucursal{
+    box-shadow: variables.$color-box-shadow 0px 0px 5px;
+}
+
+/*tamaño imagen de rrhh en pagina trabaja con nosotros*/
+.tamaño-rrhh{
+    min-width: 200px;
+    max-width: 300px;
+    margin-bottom: 1rem;
+}
+
+/*margin bottom general*/
+.margin-images{
+    margin-bottom: 1rem;
+}
+
+.orden-sucursales{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}

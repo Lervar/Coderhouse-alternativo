@@ -1,0 +1,58 @@
+@use "../utilities/variables";
+@use "../utilities/mixins-extends";
+
+/*estilizado de cards en la pagina servicios*/
+.card-servicios{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: variables.$color-box-shadow-alternative 0px 0px 5px;
+    @extend %bordes-cards;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+    gap: 0.5rem;
+}
+
+/*tamaño de las cajas de contacto*/
+.tamaño-cajas {
+    width: 90%;
+    justify-self: center;
+    margin: 0 auto 1rem auto;
+    box-shadow: variables.$color-box-shadow 0px 0px 5px;
+    @extend %bordes-cards;
+}
+
+/*cards de abajo en pagina sobre nosotros*/
+.card-sobre-nosotros {
+    background-color: variables.$secondary-color;
+    color: variables.$text-color-alternative;
+    padding: 1rem;
+    @extend %bordes-cards;
+}
+
+/*orden de cards en sobre nosotros*/
+.orden-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/*correccion de padding de contacto*/
+.padding-servicios{
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
+/*margin card de sobre nosotros*/
+.margin-card-nosotros{
+    margin: 0;
+}
+
+/*padding top y bottom para cualquier elemento*/
+.padding-card{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}

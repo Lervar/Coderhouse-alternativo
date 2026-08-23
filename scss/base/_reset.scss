@@ -1,0 +1,26 @@
+@use "../utilities/variables";
+
+/*Reset CSS*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: variables.$text-color;
+    background-color: variables.$background-color;
+    line-height: 1.6;
+
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+}
+
+/*reset para elementos*/
+.reset-elemento{
+    margin: 0;
+    padding: 0;
+}
