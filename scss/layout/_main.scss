@@ -37,6 +37,7 @@ margin-top: 0.75rem;
     justify-content: center;
 }
 
+/*se acomoda la seccion completa de contacto para que en pc se vea doble columna*/
 .row-section{
     display: flex;
     flex-direction: row;
@@ -44,6 +45,7 @@ margin-top: 0.75rem;
     justify-content: center;
 }
 
+/*se centra el lado derecho de servicios*/
 .center-servicios{
     display: flex;
     flex-direction: column;
