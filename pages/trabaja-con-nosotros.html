@@ -7,6 +7,10 @@
     <!--BOOTSTRAP-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--ANIMATE-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!--AOS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!--CSS-->
     <link rel="stylesheet" href="../styles/styles.css">
     <title>Trabaja con nosotros | Casa ASDI</title>
@@ -14,27 +18,23 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-primary padding-header">
-            <div class="container-fluid">
-                <a href="../index.html">
-                    <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
-                        alt="Logo de Casa Asdi" width="150">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                    <div class="navbar-nav botones-header">
-                        <a class="nav-link" href="../index.html">Inicio</a>
-                        <a class="nav-link" href="./servicios.html">Servicios</a>
-                        <a class="nav-link" href="./contacto.html">Contacto</a>
-                        <a class="nav-link" href="./sobre-nosotros.html">Sobre nosotros</a>
-                        <a class="nav-link active iconos-navegacion textos-medios" aria-current="page"
-                            href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
-                    </div>
-                </div>
+        <nav class="navbar navbar-expand-lg container-header">
+            <a href="../index.html">
+                <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
+                    alt="Logo de Casa Asdi">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <ul class="navbar-nav botones-header">
+                    <li><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="./servicios.html">Servicios</a></li>
+                    <li><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                    <li><a class="nav-link" href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                    <li><a class="nav-link active iconos-navegacion textos-medios" aria-current="page" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a></li>
+                </ul>
             </div>
         </nav>
         <div class="bandera"></div>
@@ -42,13 +42,13 @@
 
     <main>
         <div class="top-main">
-            <div class="centrador-texto container">
-                <h1>Trabaja con nosotros</h1>
-                <h2 class="textos-gruesos">Los grandes caminos se recorren en equipo</h2>
-                <p>Sumate a construir el futuro junto a nosotros</p>
+            <div class="centrador-texto contenedor-general">
+                <h1 class="textos-finos animate__animated animate__flipInX">Trabaja con nosotros</h1>
+                <h2 class="textos-gruesos animate__animated animate__flipInX">Los grandes caminos se recorren en equipo</h2>
+                <p class="animate__animated animate__flipInX">Sumate a construir el futuro junto a nosotros</p>
             </div>
         </div>
-        <div class="container">
+        <div class="contenedor-general">
             <section>
                 <h2 class="textos-gruesos">Sumate a nuestro equipo</h2>
                 <p>En Casa Asdi, estamos en constante búsqueda de personas talentosas y apasionadas por el mundo de los repuestos para vehículos. Si estás interesado en formar parte de nuestro equipo, te invitamos a enviarnos tu currículum y una breve carta de presentación a nuestro correo electrónico</p>
@@ -60,7 +60,7 @@
             <div class="accordion accordion-flush" id="accordionFlushExample">
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed textos-gruesos" type="button" data-bs-toggle="collapse"
+                        <button class="accordion-button collapsed textos-gruesos p-red" type="button" data-bs-toggle="collapse"
                             data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
                             📌 ¿Qué perfiles buscamos?
                         </button>
@@ -74,7 +74,7 @@
                 </div>
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed textos-gruesos" type="button" data-bs-toggle="collapse"
+                        <button class="accordion-button collapsed textos-gruesos p-red" type="button" data-bs-toggle="collapse"
                             data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
                             📌 ¿Qué ofrecemos?
                         </button>
@@ -88,7 +88,7 @@
                 </div>
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed textos-gruesos" type="button" data-bs-toggle="collapse"
+                        <button class="accordion-button collapsed textos-gruesos p-red" type="button" data-bs-toggle="collapse"
                             data-bs-target="#flush-collapseThree" aria-expanded="false"
                             aria-controls="flush-collapseThree">
                             📌 ¿Hay oportunidades para personas sin experiencia?
@@ -102,7 +102,7 @@
                 </div>
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed textos-gruesos" type="button" data-bs-toggle="collapse"
+                        <button class="accordion-button collapsed textos-gruesos p-red" type="button" data-bs-toggle="collapse"
                             data-bs-target="#flush-collapseFour" aria-expanded="false"
                             aria-controls="flush-collapseFour">
                             📌 ¿Cómo enviar tu CV?
@@ -120,23 +120,23 @@
     </main>
 
     <footer>
-        <div class="container">
+        <div class="contenedor-general">
             <div class="logo-frase">
-                <img class="img-fluid" src="../recursos/logo.png" alt="Logo de Casa Asdi" width="150">
-                <p class="centrador-texto">"No importa lo largo del camino, sino llegar con confianza."</p>
+                <img src="../recursos/logo.png" alt="Logo de Casa Asdi">
+                <p class="centrador-texto p-opacity">"No importa lo largo del camino, sino llegar con confianza."</p>
             </div>
-            <p class="reset-elemento">Cordoba - Argentina</p>
-            <h3 class="textos-medios texto-medianos reset-elemento">Enlaces rapidos</h3>
+            <p class="reset-elemento p-opacity">Córdoba - Argentina</p>
+            <h2 class="textos-medios texto-medianos reset-elemento">Enlaces rápidos</h2>
             <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="./servicios.html">Servicios</a></li>
-                <li><a href="./contacto.html">Contacto</a></li>
-                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
-                <li><a href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
+                <li><a class="p-yellow" href="../index.html">Inicio</a></li>
+                <li><a class="p-yellow" href="./servicios.html">Servicios</a></li>
+                <li><a class="p-yellow" href="./contacto.html">Contacto</a></li>
+                <li><a class="p-yellow" href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a class="p-yellow" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
                 </li>
             </ul>
 
-            <a href="https://www.facebook.com/p/CASA-ASDI-100063467714816/" target="_blank"
+            <a class="p-yellow" href="https://www.facebook.com/p/CASA-ASDI-100063467714816/" target="_blank"
                 rel="noopener noreferrer">Síguenos en Facebook</a>
 
             <small>&copy; 2026 CASA ASDI. Todos los derechos reservados.</small>
@@ -147,6 +147,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+    <!--AOS-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
 </body>
 
 </html>

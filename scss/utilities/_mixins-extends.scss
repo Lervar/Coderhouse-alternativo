@@ -1,15 +1,35 @@
 @use "./variables";
 
 /*MIXINS*/
-
+/*@include*/
 @mixin boton-estilo ($background-color,$color,$border-radius){
     background-color: $background-color;
     color: $color;
     border-radius: $border-radius;
 }
 
-/*EXTENDS*/
+@mixin tamaño-img ($width, $height){
+    width: $width;
+    height: $height;
+}
 
+@mixin typography ($font-size, $font-weight, $line-height){
+    font-size: $font-size;
+    font-weight: $font-weight;
+    line-height: $line-height;
+}
+
+/*EXTENDS*/
+/*@extend*/
 %bordes-cards{
     border-radius: 10px;
+}
+
+%displays-mobile{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+%transition {
+    transition: all 0.8s ease;
 }

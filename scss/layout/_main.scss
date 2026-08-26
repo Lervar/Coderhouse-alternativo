@@ -1,20 +1,22 @@
 @use "../utilities/variables";
+@use "../utilities/mixins-extends";
 
 main {
     background-color: variables.$background-color;
     padding-bottom: 1rem;
-}
 
-main img {
-    border-radius: 10px;
-}
+    img{
+        @extend %bordes-cards;
+        max-width: 100%;
+    }
 
-p{
+    p{
     margin-bottom: 0.5rem;
-}
+    }
 
-label{
-margin-top: 0.75rem;
+    label{
+    margin-top: 0.75rem;
+    }
 }
 
 /*fondo de parte superior de la pagina de contacto*/
@@ -25,30 +27,90 @@ margin-top: 0.75rem;
     margin-bottom: 1rem;
 }
 
-/*centrador de textos varios*/
-.centrador-texto{
-    text-align: center;
+/*container general para main*/
+.contenedor-general{
+    width: 100%;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
 }
 
-/*centrado de seccion index*/
-.center-section{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+/*distribucion de elementos en main*/
+.distribucion-main{
+    @extend %displays-mobile;
+    gap: 2rem;
+    align-items: start;
+    width: 100%;
+    height: 100%;
 }
 
-/*se acomoda la seccion completa de contacto para que en pc se vea doble columna*/
-.row-section{
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-/*se centra el lado derecho de servicios*/
-.center-servicios{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+/*acomodar main servicios*/
+.conjunto-servicios{
+    @extend %displays-mobile;
+    gap: 1.5rem;
     align-items: center;
+    margin: 0 1rem 1rem 1rem;
+}
+
+/*acomodar seccion contacto*/
+.grid-contacto{
+    @extend %displays-mobile;
+}
+
+/*orden de imagenes de sucursales en sobre nosotros*/
+.orden-sucursales {
+    @extend %displays-mobile;
+    gap: 1.5rem;
+}
+
+/*orden de cards en sobre nosotros*/
+.orden-cards{
+    @extend %displays-mobile;
+    gap: 1rem;
+}
+
+/*medias de contenedor general para que se ajuste el main*/
+@media (min-width: 768px){
+    .contenedor-general{
+        max-width: 720px;
+    }
+    .distribucion-main{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .conjunto-servicios{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .orden-sucursales {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .orden-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 992px) {
+    .contenedor-general{
+        max-width: 960px;
+    }
+    .grid-contacto{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1200px) {
+    .contenedor-general{
+        max-width: 1140px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .contenedor-general{
+        max-width: 1320px;
+    }
 }

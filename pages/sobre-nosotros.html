@@ -7,6 +7,10 @@
     <!--BOOTSTRAP-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--ANIMATE-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!--AOS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!--CSS-->
     <link rel="stylesheet" href="../styles/styles.css">
     <title>Sobre Nosotros | Casa ASDI</title>
@@ -14,27 +18,24 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-primary padding-header">
-            <div class="container-fluid">
-                <a href="../index.html">
-                    <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
-                        alt="Logo de Casa Asdi" width="150">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                    <div class="navbar-nav botones-header">
-                        <a class="nav-link" href="../index.html">Inicio</a>
-                        <a class="nav-link" href="./servicios.html">Servicios</a>
-                        <a class="nav-link" href="./contacto.html">Contacto</a>
-                        <a class="nav-link active iconos-navegacion textos-medios" aria-current="page"
-                            href="./sobre-nosotros.html">Sobre nosotros</a>
-                        <a class="nav-link" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
-                    </div>
-                </div>
+        <nav class="navbar navbar-expand-lg container-header">
+            <a href="../index.html">
+                <img src="https://casaasdi.com.ar/wp-content/uploads/2023/08/logo-casa-asdi-nuevo.png"
+                    alt="Logo de Casa Asdi">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <ul class="navbar-nav botones-header">
+                    <li><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li><a class="nav-link" href="./servicios.html">Servicios</a></li>
+                    <li><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                    <li><a class="nav-link active iconos-navegacion textos-medios" aria-current="page" href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                    <li><a class="nav-link" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a></li>
+                </ul>
             </div>
         </nav>
         <div class="bandera"></div>
@@ -42,16 +43,15 @@
 
     <main>
         <div class="top-main">
-            <div class="centrador-texto container">
-                <h1>Sobre Nosotros</h1>
-                <h2 class="textos-gruesos">Los caminos cambian.
-                    Los valores permanecen</h2>
-                <p>Y eso marca la diferencia</p>
+            <div class="centrador-texto contenedor-general">
+                <h1 class="textos-finos animate__animated animate__flipInX">Sobre Nosotros</h1>
+                <h2 class="textos-gruesos animate__animated animate__flipInX">Los caminos cambian, los valores permanecen</h2>
+                <p class="animate__animated animate__flipInX">Y eso marca la diferencia</p>
             </div>
         </div>
-        <div class="container">
+        <div class="contenedor-general">
             <section>
-                <h2 class="textos-gruesos">¿Quienes somos?</h2>
+                <h2 class="textos-gruesos">¿Quiénes somos?</h2>
                 <p>Casa Asdi es una empresa dedicada a la venta de repuestos para vehículos. Con años de experiencia en el mercado, nos hemos consolidado como una de las principales opciones para nuestros clientes.
                 Nuestro objetivo es ofrecer productos de alta calidad y un servicio excepcional para satisfacer las necesidades de nuestros clientes.
                 Actualmente contamos con tres sucursales ubicadas en diferentes puntos de la ciudad, lo que nos permite brindar un mejor servicio y una mayor cobertura a nuestros clientes. En Casa Asdi, nos enorgullece ser una empresa comprometida con la calidad y la satisfacción del cliente.
@@ -61,63 +61,64 @@
             </section>
             <h2 class="centrador-texto">Nuestras Sucursales</h2>
             <section class="orden-sucursales centrador-texto">
-                <figure class="col-12 col-md-3">
+                <figure data-aos="zoom-in">
                     <img class="img-fluid estilo-sucursal"
                         src="../recursos/sucursal-humberto.jpg"
                         alt="Imagen de Tienda de Casa Asdi de Humberto Primo">
                     <figcaption>Sucursal de Humberto Primo 712</figcaption>
                 </figure>
-                <figure class="col-12 col-md-3">
+                <figure data-aos="zoom-in">
                     <img class="img-fluid estilo-sucursal"
                         src="https://casaasdi.com.ar/wp-content/uploads/2024/06/mosenior-pablo-cabrera-3130.jpg"
                         alt="Imagen de Tienda de Casa Asdi de Monseñor Pablo Cabrera">
                     <figcaption>Sucursal de Monseñor Pablo Cabrera 3130</figcaption>
                 </figure>
-                <figure class="col-12 col-md-3">
+                <figure data-aos="zoom-in">
                     <img class="img-fluid estilo-sucursal"
                         src="https://casaasdi.com.ar/wp-content/uploads/2024/06/avenida-colon-3793.jpg"
                         alt="Imagen de Tienda de Casa Asdi de Av. Colón">
                     <figcaption>Sucursal de Av. Colón 3793</figcaption>
                 </figure>
             </section>
-            <section class="centrador-texto orden-cards">
-                <div class="card-sobre-nosotros col-8 col-md-5">
+            <section class="centrador-texto orden-cards" data-aos="zoom-in">
+                <div class="card-sobre-nosotros">
                     <p class="textos-gruesos texto-altos margin-card-nosotros">+50</p>
                     <p class="margin-card-nosotros">Años de experiencia</p>
                 </div>
-                <div class="card-sobre-nosotros col-8 col-md-5">
+                <div class="card-sobre-nosotros">
                     <p class="textos-gruesos texto-altos margin-card-nosotros">+10.000</p>
                     <p class="margin-card-nosotros">Productos</p>
                 </div>
-                <div class="card-sobre-nosotros col-8 col-md-5">
+                <div class="card-sobre-nosotros">
                     <p class="textos-gruesos texto-altos margin-card-nosotros">Envios</p>
                     <p class="margin-card-nosotros">En todo el pais</p>
                 </div>
-                <div class="card-sobre-nosotros col-8 col-md-5">
+                <div class="card-sobre-nosotros">
                     <p class="textos-gruesos texto-altos margin-card-nosotros">100%</p>
                     <p class="margin-card-nosotros">Compromiso</p>
                 </div>
             </section>
+        </div>
     </main>
 
     <footer>
-        <div class="container">
+        <div class="contenedor-general">
             <div class="logo-frase">
-                <img class="img-fluid" src="../recursos/logo.png" alt="Logo de Casa Asdi" width="150">
-                <p class="centrador-texto">"El camino siempre recompensa a quienes están preparados."</p>
+                <img src="../recursos/logo.png" alt="Logo de Casa Asdi">
+                <p class="centrador-texto p-opacity">"El camino siempre recompensa a quienes están preparados."</p>
             </div>
-            <p class="reset-elemento">Cordoba - Argentina</p>
-            <h3 class="textos-medios texto-medianos reset-elemento">Enlaces rapidos</h3>
+            <p class="reset-elemento p-opacity">Córdoba - Argentina</p>
+            <h2 class="textos-medios texto-medianos reset-elemento">Enlaces rápidos</h2>
             <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="./servicios.html">Servicios</a></li>
-                <li><a href="./contacto.html">Contacto</a></li>
-                <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
-                <li><a href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
+                <li><a class="p-yellow" href="../index.html">Inicio</a></li>
+                <li><a class="p-yellow" href="./servicios.html">Servicios</a></li>
+                <li><a class="p-yellow" href="./contacto.html">Contacto</a></li>
+                <li><a class="p-yellow" href="./sobre-nosotros.html">Sobre nosotros</a></li>
+                <li><a class="p-yellow" href="./trabaja-con-nosotros.html">Trabaja con nosotros</a>
                 </li>
             </ul>
 
-            <a href="https://www.facebook.com/p/CASA-ASDI-100063467714816/" target="_blank"
+            <a class="p-yellow" href="https://www.facebook.com/p/CASA-ASDI-100063467714816/" target="_blank"
                 rel="noopener noreferrer">Síguenos en Facebook</a>
 
             <small>&copy; 2026 CASA ASDI. Todos los derechos reservados.</small>
@@ -128,6 +129,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+    <!--AOS-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
 </body>
 
 </html>

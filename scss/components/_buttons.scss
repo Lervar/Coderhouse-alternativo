@@ -6,6 +6,13 @@
     @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
     padding: 1rem;
     margin-top: 0.75rem;
+
+    @extend %transition;
+
+    &:hover {
+        @include mixins-extends.boton-estilo(variables.$tertiary-color, variables.$text-color, 20px);
+        border: 1px solid variables.$color-border;
+    } 
 }
 
 /*botones que estan en la pagina servicios*/
@@ -14,13 +21,26 @@
     border-style: none;
     padding: 0.75rem;
     font-size: 1.25rem;
-    margin: 0rem auto 0.75rem auto
+    margin: 0rem auto 0.75rem auto;
+
+    @extend %transition;
+
+    &:hover {
+        @include mixins-extends.boton-estilo(variables.$tertiary-color, variables.$text-color, 20px);
+        border: 1px solid variables.$color-border;
+    } 
 }
 
 /*boton que dirige a whatsapp en la pagina servicios*/
 .boton-whatsapp{
     @include mixins-extends.boton-estilo(variables.$color-whatsapp, variables.$text-color-alternative, 10px);
     padding: 1rem;
+
+    @extend %transition;
+
+    &:hover{
+        font-weight: 600;
+    }
 }
 
 /*boton de enviar en pagina de contacto*/
@@ -29,6 +49,13 @@
     @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
     padding: 0.5rem 0.75rem;
     margin-top: 0.5rem;
+
+    @extend %transition;
+
+    &:hover{
+        @include mixins-extends.boton-estilo(variables.$tertiary-color, variables.$text-color, 10px);
+        border: 1px solid variables.$color-border;
+    }
 }
 
 /*estilizado de boton rrhh en pagina trabaja con nosotros*/
@@ -37,4 +64,11 @@
     @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 50px);
     padding: 1rem 1.5rem;
     margin: 0rem 1rem 1rem 1rem;
+
+    @extend %transition;
+
+    &:hover {
+        @include mixins-extends.boton-estilo(variables.$tertiary-color, variables.$text-color, 10px);
+        border: 1px solid variables.$color-border;
+    }
 }

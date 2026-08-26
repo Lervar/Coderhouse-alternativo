@@ -1,3 +1,5 @@
+@use "../utilities/variables";
+
 /*Grosor y tamaño de titulos o textos especificos*/
 
 .textos-gruesos{
@@ -18,4 +20,32 @@
 
 .texto-medianos{
     font-size: 1.75rem;
+}
+
+/*pintar de rojo con hover*/
+.p-red{
+    transition: all 0.3s ease;
+
+    &:hover{
+        color: variables.$secondary-color;
+    }
+}
+
+/*pintar de amarillo con hover*/
+.p-yellow{
+    transition: all 0.3s ease;
+    
+    &:hover{
+        color: variables.$tertiary-color;
+    }
+}
+
+/*bajar la opacidad de p en footer e iluminar con hover*/
+.p-opacity{
+    transition: all 0.3s ease;
+
+    &:hover{
+        opacity: 100%;
+    }
+
 }
