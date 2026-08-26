@@ -54,6 +54,14 @@ main {
     margin: 0 1rem 1rem 1rem;
 }
 
+/*se centra el lado derecho de servicios*/
+.center-servicios{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 /*acomodar seccion contacto*/
 .grid-contacto{
     @extend %displays-mobile;
