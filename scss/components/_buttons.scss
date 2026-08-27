@@ -3,9 +3,14 @@
 
 /*estilizado de boton de contacto en index*/
 .boton-contacto {
+    display: flex;
+    flex-direction: column;
+
     @include mixins-extends.boton-estilo(variables.$secondary-color, variables.$text-color-alternative, 10px);
     padding: 1rem;
     margin-top: 0.75rem;
+    @include mixins-extends.typography(2rem, 600, 2.5rem);
+    border: 1px solid transparent;
 
     @extend %transition;
 
