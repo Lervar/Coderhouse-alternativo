@@ -3,6 +3,7 @@
 
 /*sombreado en sucursales en la pagina sobre nosotros*/
 .estilo-sucursal{
+    margin-bottom: 0.5rem;
     box-shadow: variables.$color-box-shadow 0px 0px 5px;
 
     transition: all 0.3s ease;

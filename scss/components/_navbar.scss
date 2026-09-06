@@ -1,4 +1,5 @@
 @use "../utilities/variables";
+@use "../utilities/mixins-extends";
 
 /*bandera de header*/
 .bandera {
@@ -14,20 +15,46 @@
     );
 }
 
-/*Estilizar iconos de navegacion*/
+/*Estilizar iconos de navegacion activos*/
 .iconos-navegacion {
+    display: block;
+    padding: 0.5rem 1rem;
     border-radius: 10px;
-    border: 1px solid variables.$color-border;
-    padding-left: 10px;
-    margin-top: 0.25rem;
+    background-color: variables.$secondary-color;
+    color: variables.$text-color-alternative;
+    font-weight: 600;
+
+    @extend %transition;
+
+    &:hover{
+        box-shadow: variables.$secondary-color 0px 0px 6px;
+    }
 }
 
+/*estilizar iconos de navegacion que no estan activos*/
+.icono-negativo{
+    display: block;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 400;
+    opacity: 75%;
+
+    @extend %transition;
+
+    &:hover{
+        font-weight: 600;
+        opacity: 100%;
+    }
+}
+
+/*ordena la posicion de todos los botones del navbar*/
 .botones-header{
-    margin: 0 2rem 0 auto;
+    margin: 0.75rem 2rem 0 auto;
 }
 
 @media (min-width: 992px) {
     .botones-header{
         gap: 1rem;
+        margin-top: 0;
     }
 }
